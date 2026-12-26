@@ -6,7 +6,7 @@ Analysis of 19,771 customer bills from a UK online gift-ware retailer (Dec 2010 
 
 **Tools:** Python, Pandas, Matplotlib, mlxtend (Apriori), Google Colab
 
-**Dataset:** Online Retail II (`online_retail_II.csv`) from Kaggle: [PASTE YOUR KAGGLE LINK HERE]. Real transactions from a UK-based online gift-ware retailer. The file is not included in this repository because of its size (44 MB).
+**Dataset:** Online Retail II (`online_retail_II.csv`) from Kaggle: https://www.kaggle.com/datasets. Real transactions from a UK-based online gift-ware retailer. The file is not included in this repository because of its size (44 MB).
 
 ## Business questions
 1. What does a typical bill look like?
